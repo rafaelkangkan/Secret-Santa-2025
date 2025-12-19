@@ -1,0 +1,5 @@
+{
+  "name": "Secret Santa Reveal",
+  "description": "A personalized mobile web experience for a Secret Santa recipient, featuring a digital unboxing, a heartfelt letter, and AI-generated holiday blessings.",
+  "requestFramePermissions": []
+}
